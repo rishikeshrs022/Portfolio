@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rishikesh R S | Portfolio</title>
+    <!-- CSS Style sheets -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Ambient Glowing Background Circles -->
+    <div class="bg-glow-container">
+        <div class="glow-circle glow-1"></div>
+        <div class="glow-circle glow-2"></div>
+        <div class="glow-circle glow-3"></div>
+    </div>
+
+    <!-- Floating Navigation Bar -->
+    <header id="header">
+        <div class="container nav-wrapper">
+            <a href="#home" class="logo">
+                RISHIKESH<span>R S</span><span class="logo-dot"></span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home">
+        <div class="container hero-wrapper">
+            <div class="hero-content">
+                <div class="hero-tag">B.Sc. Information Technology</div>
+                <h1 class="hero-title">Hi, I'm <span>Rishikesh</span></h1>
+                <div class="hero-subtitle" id="hero-subtitle"></div>
+                <p class="hero-desc">
+                    Detail-oriented Information Technology student with a strong foundation in programming, web development, and problem-solving. Eager to build innovative applications and explore emerging technologies.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Contact Me <i class="fa-solid fa-paper-plane"></i></a>
+                    <a href="resume.pdf" class="btn btn-outline" download="Rishikesh_Resume.pdf">Download Resume <i class="fa-solid fa-download"></i></a>
+                </div>
+                <div class="hero-socials">
+                    <a href="mailto:rishikeshrs022@gmail.com" target="_blank" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="tel:+918838778735" title="Phone"><i class="fa-solid fa-phone"></i></a>
+                    <a href="https://github.com/rishikeshrs022" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/rishikesh-r-s-dev/" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://www.hackerrank.com/profile/rishikeshrs022" target="_blank" title="HackerRank"><i class="fa-brands fa-hackerrank"></i></a>
+                    <a href="https://leetcode.com/u/rishikeshrs22/" target="_blank" title="LeetCode"><i class="fa-solid fa-code"></i></a>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <div class="portrait-wrapper">
+                    <div class="portrait-glow"></div>
+                    <div class="portrait-card">
+                        <img src="profile.png" alt="Rishikesh R S" class="portrait-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About & Skills Section -->
+    <section id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">A summary of my background, interests, and the technologies I work with.</p>
+            </div>
+            
+            <div class="about-grid">
+                <!-- Bio summary & Details -->
+                <div class="glass-card about-text-card">
+                    <h3>Professional Summary</h3>
+                    <p class="about-summary">
+                        Motivated and detail-oriented Information Technology student with a strong foundation in programming, web development, and problem-solving. Eager to apply technical skills, learn new technologies, and contribute to a dynamic organization.
+                    </p>
+                    
+                    <h3 style="margin-top: 1rem;">Areas of Interest</h3>
+                    <div class="soft-skills-flex">
+                        <span class="soft-chip">Software Development</span>
+                        <span class="soft-chip">Web Development</span>
+                        <span class="soft-chip">Artificial Intelligence</span>
+                        <span class="soft-chip">Java Programming</span>
+                        <span class="soft-chip">Problem Solving</span>
+                        <span class="soft-chip">Learning New Technologies</span>
+                    </div>
+
+                    <div class="info-details">
+                        <div class="info-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Coimbatore, Tamil Nadu, India</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>rishikeshrs022@gmail.com</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+91 88387 78735</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-briefcase"></i>
+                            <span>Student / Developer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Technical & Soft Skills -->
+                <div class="skills-column">
+                    <div class="skills-subsection">
+                        <h3 class="skills-subtitle">Technical Skills</h3>
+                        <div class="skills-grid">
+                            <div class="skill-chip">
+                                <i class="fa-brands fa-java"></i>
+                                <span>Java</span>
+                            </div>
+                            <div class="skill-chip">
+                                <i class="fa-solid fa-code"></i>
+                                <span>DSA</span>
+                            </div>
+                            <div class="skill-chip">
+                                <i class="fa-brands fa-html5"></i>
+                                <span>HTML5</span>
+                            </div>
+                            <div class="skill-chip">
+                                <i class="fa-brands fa-css3-alt"></i>
+                                <span>CSS3</span>
+                            </div>
+                            <div class="skill-chip">
+                                <i class="fa-solid fa-database"></i>
+                                <span>MySQL</span>
+                            </div>
+                            <div class="skill-chip">
+                                <i class="fa-solid fa-lightbulb"></i>
+                                <span>Problem Solving</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills-subsection">
+                        <h3 class="skills-subtitle">Soft Skills</h3>
+                        <div class="soft-skills-flex">
+                            <span class="soft-chip">Teamwork</span>
+                            <span class="soft-chip">Communication</span>
+                            <span class="soft-chip">Analytical Thinking</span>
+                            <span class="soft-chip">Time Management</span>
+                            <span class="soft-chip">Quick Learning</span>
+                        </div>
+                    </div>
+
+                    <div class="skills-subsection">
+                        <h3 class="skills-subtitle">Extracurriculars</h3>
+                        <div class="soft-skills-flex">
+                            <span class="soft-chip">Video Editing</span>
+                            <span class="soft-chip">CrossFit Training</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Education</h2>
+                <p class="section-subtitle">My academic history and milestones.</p>
+            </div>
+
+            <div class="timeline">
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-card">
+                        <span class="timeline-date">2024 - Present</span>
+                        <h3>B.Sc. Information Technology</h3>
+                        <p class="timeline-institute">KPR College of Arts, Science and Research, Coimbatore</p>
+                        <div class="timeline-grade">
+                            <i class="fa-solid fa-chart-line"></i>
+                            <span>CGPA: 8.0/10</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-card">
+                        <span class="timeline-date">Completed in 2024</span>
+                        <h3>Higher Secondary (Class XII)</h3>
+                        <p class="timeline-institute">AKN Higher Secondary School, Avinashi</p>
+                        <div class="timeline-grade">
+                            <i class="fa-solid fa-award"></i>
+                            <span>Percentage: 93%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-card">
+                        <span class="timeline-date">Completed in 2022</span>
+                        <h3>Secondary School (Class X)</h3>
+                        <p class="timeline-institute">AKN Higher Secondary School, Avinashi</p>
+                        <div class="timeline-grade">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <span>Percentage: 78.6%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Projects</h2>
+                <p class="section-subtitle">Explore featured projects with live interactive simulators built directly into this page.</p>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1: CampusAI -->
+                <div class="glass-card project-card">
+                    <div class="project-header">
+                        <i class="fa-solid fa-comments-dollar project-icon" style="color: #34d399;"></i>
+                        <div class="project-links">
+                            <a href="https://github.com/rishikeshrs022" target="_blank" class="project-link-btn" title="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3>CampusAI - AI College Chatbot</h3>
+                    <p class="project-desc">
+                        An intelligent college helper developed to handle academic queries, college resources, and student services. Utilizes basic Natural Language Processing (NLP) techniques to match intent and deliver accurate answers, improving information accessibility.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Java</span>
+                        <span class="tech-tag">NLP</span>
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">Problem Solving</span>
+                    </div>
+                    <div class="demo-trigger-wrapper">
+                        <span>Interactive Demo Available</span>
+                        <button class="btn btn-primary btn-sm demo-btn" data-project="campusai">
+                            Try Chatbot <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 2: TrafficEye -->
+                <div class="glass-card project-card">
+                    <div class="project-header">
+                        <i class="fa-solid fa-traffic-light project-icon" style="color: #60a5fa;"></i>
+                        <div class="project-links">
+                            <a href="https://github.com/rishikeshrs022" target="_blank" class="project-link-btn" title="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3>TrafficEye - Smart Traffic System</h3>
+                    <p class="project-desc">
+                        A real-time traffic monitoring solution utilizing computer vision (YOLO, OpenCV) to analyze vehicle queues and adjust traffic signals adaptively. Includes a comprehensive dashboard visualizer for live congestion tracking, traffic signal phases, and emergency vehicle prioritizations.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">FastAPI</span>
+                        <span class="tech-tag">YOLO/OpenCV</span>
+                        <span class="tech-tag">Leaflet.js</span>
+                    </div>
+                    <div class="demo-trigger-wrapper">
+                        <span>Interactive Simulation Available</span>
+                        <button class="btn btn-primary btn-sm demo-btn" data-project="trafficeye">
+                            Open Simulator <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Showcase Drawer (Rendered inline below grid) -->
+                <div class="project-showcase-drawer" id="project-showcase-drawer">
+                    <div class="showcase-header">
+                        <div class="showcase-title" id="showcase-title">
+                            <!-- Populated dynamically -->
+                        </div>
+                        <button class="close-showcase" id="close-showcase" aria-label="Close Showcase">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+                    </div>
+                    <div class="showcase-body">
+                        <!-- CampusAI Mini Chatbot UI -->
+                        <div class="chatbot-widget-container" id="widget-campusai" style="display: none;">
+                            <div class="chatbot-intro">
+                                <h4>CampusAI College Helper</h4>
+                                <p>This chatbot matches intents to answer questions about campus locations, courses, and admissions. Try asking something, or click a suggestion below!</p>
+                                <div class="chat-suggestions">
+                                    <button class="suggestion-btn" data-query="What is Rishikesh's major?">What is Rishikesh's major?</button>
+                                    <button class="suggestion-btn" data-query="What skills does Rishikesh have?">What skills does Rishikesh have?</button>
+                                    <button class="suggestion-btn" data-query="Tell me about TrafficEye.">Tell me about TrafficEye.</button>
+                                    <button class="suggestion-btn" data-query="How can I contact Rishikesh?">How can I contact Rishikesh?</button>
+                                </div>
+                            </div>
+                            <div class="chatbot-window">
+                                <div class="chat-messages" id="chat-messages">
+                                    <div class="chat-bubble bot">
+                                        Hi! I'm CampusAI, Rishikesh's chatbot assistant. You can ask me questions about Rishikesh's studies, skills, projects, or how to get in touch. How can I help you today?
+                                    </div>
+                                </div>
+                                <div class="chat-input-wrapper">
+                                    <input type="text" class="chat-input" id="chat-input" placeholder="Type a message..." autocomplete="off">
+                                    <button class="chat-send-btn" id="chat-send-btn">
+                                        <i class="fa-solid fa-paper-plane"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- TrafficEye Canvas Simulator UI -->
+                        <div class="trafficeye-widget-container" id="widget-trafficeye" style="display: none;">
+                            <div class="simulation-panel">
+                                <canvas id="trafficeye-canvas"></canvas>
+                                <div class="simulation-controls-overlay">
+                                    <button class="sim-btn active" id="btn-toggle-sim">Pause Sim</button>
+                                    <button class="sim-btn" id="btn-spawn-emergency">Trigger Emergency Vehicle</button>
+                                </div>
+                            </div>
+                            <div class="dashboard-panel">
+                                <div class="dashboard-intro">
+                                    <h4>TrafficEye Smart Control Room</h4>
+                                    <p>Our algorithm counts vehicles at the intersection and dynamically adjusts light duration. Watch how emergency vehicle signals override instantly.</p>
+                                    <div class="telemetry-grid">
+                                        <div class="telemetry-card">
+                                            <div class="telemetry-label">Active Light</div>
+                                            <div class="telemetry-val signal-status-indicator">
+                                                <div class="light-dot red" id="light-ns"></div>
+                                                <span id="light-text">N-S GREEN</span>
+                                            </div>
+                                        </div>
+                                        <div class="telemetry-card">
+                                            <div class="telemetry-label">Signal Strategy</div>
+                                            <div class="telemetry-val" id="telemetry-strategy" style="font-size: 1.1rem;">ADAPTIVE</div>
+                                        </div>
+                                        <div class="telemetry-card">
+                                            <div class="telemetry-label">Vehicles Counted</div>
+                                            <div class="telemetry-val" id="telemetry-count">0</div>
+                                        </div>
+                                        <div class="telemetry-card">
+                                            <div class="telemetry-label">Wait Time Saved</div>
+                                            <div class="telemetry-val" id="telemetry-saved">34.2%</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="overrides-section">
+                                    <h5>Simulation Controls</h5>
+                                    <div class="slider-container">
+                                        <label for="density-slider">
+                                            <span>Traffic Density Level</span>
+                                            <span id="density-val">Medium</span>
+                                        </label>
+                                        <input type="range" class="sim-slider" id="density-slider" min="1" max="3" value="2">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements & Certifications Section -->
+    <section id="achievements">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Certifications & Achievements</h2>
+                <p class="section-subtitle">Certificates and hackathon participations that validate my skills.</p>
+            </div>
+
+            <div class="cert-grid">
+                <!-- Cert 1 -->
+                <div class="glass-card cert-card">
+                    <div class="cert-badge">
+                        <i class="fa-solid fa-certificate"></i>
+                    </div>
+                    <div>
+                        <span class="cert-issuer">HackerRank</span>
+                        <h3>Java (Basic)</h3>
+                        <p class="cert-desc">Demonstrated proficiency in Java fundamentals, including OOP, control structures, exception handling, data structures, and basic problem solving.</p>
+                    </div>
+                </div>
+
+                <!-- Cert 2 -->
+                <div class="glass-card cert-card">
+                    <div class="cert-badge">
+                        <i class="fa-solid fa-lightbulb"></i>
+                    </div>
+                    <div>
+                        <span class="cert-issuer">Smart India Hackathon</span>
+                        <h3>SIH 2025 Participant</h3>
+                        <p class="cert-desc">Participated in Smart India Hackathon (SIH) 2025, solving real-world challenges alongside fellow innovators in a high-intensity environment.</p>
+                    </div>
+                </div>
+
+                <!-- Cert 3 -->
+                <div class="glass-card cert-card">
+                    <div class="cert-badge">
+                        <i class="fa-solid fa-trophy"></i>
+                    </div>
+                    <div>
+                        <span class="cert-issuer">Technical Contests</span>
+                        <h3>Technical Events & Coding Contests</h3>
+                        <p class="cert-desc">Regularly participating in coding competitions and technical events to hone programming ability, speed, and analytical thinking.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's discuss projects, opportunities, or just connect.</p>
+            </div>
+
+            <div class="contact-wrapper">
+                <!-- Left: Info Column -->
+                <div class="contact-info-column">
+                    <div class="glass-card" style="display: flex; flex-direction: column; gap: 2rem;">
+                        <h3>Contact Information</h3>
+                        <div class="contact-details">
+                            <div class="contact-card-mini">
+                                <div class="contact-icon-wrapper">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <p>Email Me</p>
+                                    <h4><a href="mailto:rishikeshrs022@gmail.com">rishikeshrs022@gmail.com</a></h4>
+                                </div>
+                            </div>
+                            <div class="contact-card-mini">
+                                <div class="contact-icon-wrapper">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div>
+                                    <p>Call Me</p>
+                                    <h4><a href="tel:+918838778735">+91 88387 78735</a></h4>
+                                </div>
+                            </div>
+                            <div class="contact-card-mini">
+                                <div class="contact-icon-wrapper">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div>
+                                    <p>Location</p>
+                                    <h4>Coimbatore, Tamil Nadu, India</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Form -->
+                <div class="glass-card">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="form-name">Name</label>
+                            <input type="text" id="form-name" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-email">Email</label>
+                            <input type="email" id="form-email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message">Message</label>
+                            <textarea id="form-message" class="form-control" placeholder="Write your message here..." required></textarea>
+                        </div>
+                        <div class="submit-btn-wrapper">
+                            <button type="submit" class="btn btn-primary" id="btn-submit-form">
+                                Send Message <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </div>
+                        <div class="form-status" id="form-status">
+                            <!-- Populated by JS -->
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-wrapper">
+            <div class="logo">
+                RISHIKESH<span>R S</span><span class="logo-dot"></span>
+            </div>
+            <div class="footer-socials">
+                <a href="mailto:rishikeshrs022@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                <a href="tel:+918838778735" title="Phone"><i class="fa-solid fa-phone"></i></a>
+                <a href="https://github.com/rishikeshrs022" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/rishikesh-r-s-dev/" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://www.hackerrank.com/profile/rishikeshrs022" target="_blank" title="HackerRank"><i class="fa-brands fa-hackerrank"></i></a>
+                <a href="https://leetcode.com/u/rishikeshrs22/" target="_blank" title="LeetCode"><i class="fa-solid fa-code"></i></a>
+            </div>
+            <p class="footer-text">
+                &copy; 2026 Rishikesh R S. All rights reserved. Made with <i class="fa-solid fa-heart footer-heart"></i> in Coimbatore.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Scroll to top">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+</body>
+</html>
